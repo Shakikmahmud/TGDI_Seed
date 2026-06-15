@@ -1,0 +1,10 @@
+cutoff,cutoff_hour,model,accuracy,weighted_f1
+First 24 hours,24,Logistic Regression,0.7666666666666667,0.7567821994009414
+First 24 hours,24,Random Forest,0.6666666666666666,0.6268939393939393
+First 24 hours,24,Gradient Boosting,0.7,0.6533333333333334
+First 48 hours,48,Logistic Regression,0.8,0.8036199095022625
+First 48 hours,48,Random Forest,0.7666666666666667,0.7685859772816296
+First 48 hours,48,Gradient Boosting,0.8333333333333334,0.8347042694868783
+First 72 hours,72,Logistic Regression,0.7666666666666667,0.7705948372615038
+First 72 hours,72,Random Forest,0.8,0.8036199095022625
+First 72 hours,72,Gradient Boosting,0.8333333333333334,0.8361904761904762
